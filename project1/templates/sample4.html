@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2px" cellspacing="0px" cellpadding="35px">
+        <tr>
+            <th><h1>id</h1></th>
+            <th><h1>title</h1></th>
+            <th><h1>Category</h1></th>
+            <th><h1>Brand</h1></th>
+            <th><h1>Price</h1></th>
+            <th><h1>Rating</h1></th>
+            <th><h1>Stock</h1></th>
+            <th><h1>Images</h1></th>
+        </tr>
+        {% for product in product_details.products %}
+         <tr>
+            <td><h1>{{product.id}}</h1></td>
+            <td><h1>{{product.title}}</h1></td>
+            <td><h1>{{product.category}}</h1></td>
+            <td><h1>{{product.brand}}</h1></td>
+            <td><h1>{{product.price}}</h1></td>
+            <td><h1>{{product.rating}}</h1></td>
+            <td><h1>{{product.stock}}</h1></td>
+            <td><img src="{{product.images.0}}" alt=""></td>
+        </tr>
+        {% endfor %}
+
+
+    </table>
+
+</body>
+</html>

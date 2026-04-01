@@ -1,0 +1,25 @@
+.main{
+    background-color: beige;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.product{
+    background-color: wheat;
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+    border: 10%;
+    padding: 20px;
+    margin: 10px;
+}
+.product img{
+    display:block ;
+    margin: auto;
+}
+.content{
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+    padding: 20px;
+}

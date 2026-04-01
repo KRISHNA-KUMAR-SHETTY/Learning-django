@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title  %}
+{{one_recipe.name}}
+{% endblock %}
+{% block content  %}
+<link rel="stylesheet" href="{% static 'Css/onerep.css'  %}">
+<div class="main">
+    <div class="product">
+   <img src="{{one_recipe.image}}" alt="" height="250px"> 
+   </div>
+   
+   <div class="content">
+    <h2>{{one_recipe.name}}</h2>
+    <h2>cuisine:{{one_recipe.cuisine}}</h2>
+    <h2>{{one_recipe.servings}}</h2>
+    <h2>Rating:{{one_recipe.rating}}⭐️</h2>
+    <h2>Meal-type:{{one_recipe.mealType.0}}</h2>
+   </div>
+
+   </div>
+{% endblock %}

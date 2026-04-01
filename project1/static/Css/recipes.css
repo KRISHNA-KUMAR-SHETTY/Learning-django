@@ -1,0 +1,31 @@
+.pro-container{
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: auto;
+}
+.pro-container a{
+    text-decoration: none;
+}
+.products{
+    height: 200px;
+    width: 200px;
+    background-color: whitesmoke;
+    margin: 10px;
+    border-radius: 10%;
+    padding: 15px;
+
+}
+.products:hover{
+    transform: scale(1.1);
+    box-shadow: 5px 8px 10px black;
+}
+.products img{
+    display: block;
+    margin: auto;
+}
+.products h1{
+    font-size: 18px;
+    color: black;
+    
+}

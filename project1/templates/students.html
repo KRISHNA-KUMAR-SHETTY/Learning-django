@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% load custom_filters %}
+    name: {{name}} {{name|upper}} {{name|length}}  {{name|capfirst}}  {{name|truncatechars:2}} {{name|lower}} {{name|slice:"::-1"}}<br>
+    <br>
+    name:{{name|vowel}}
+    <br>
+    percentage:{{marks|percentage:400}}
+    <br>
+    std:{{std}} <br>
+    marks: {{marks}} <br>
+    
+    <br>
+    subjects:{{subjects}} <br> <br>
+    <table border="1px " cellspacing="0px" cellpadding="10px">
+        <tr>
+            <td>subject</td>
+            <td>marks</td>
+        </tr>
+        <tr>
+            <td>{{subjects.0.name}} </td>
+            <td>{{subjects.0.mark}}</td>
+        </tr>
+
+        <tr>
+            <td>{{subjects.1.name}}</td>
+            <td>{{subjects.1.mark}}</td>
+        </tr>
+
+        <tr>
+            <td>{{subjects.2.name}}</td>
+            <td>{{subjects.2.mark}}</td>
+        </tr>
+
+        <tr>
+            <td>{{subjects.3.name}}</td>
+            <td>{{subjects.3.mark}}</td>
+        </tr>
+
+    </table>
+</body>
+</html>
